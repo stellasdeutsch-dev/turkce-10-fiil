@@ -307,6 +307,12 @@ section{padding:84px 0}.sh{margin-bottom:36px}.one{max-width:1040px;margin-left:
 @media(max-width:640px){.mk{grid-template-columns:minmax(0,1fr);padding:14px 14px 16px;gap:12px;margin-bottom:10px}.mk>svg{display:none}.mk .phw{min-height:96px;gap:12px}.mk .ph{font-size:27px}.mk .ph small{font-size:16px;margin-top:5px}.mk .ctl{gap:8px;justify-content:space-between}.mk .tabs{gap:5px;flex-wrap:nowrap}.mk .tab{padding:8px 12px;min-height:44px;font-size:15px}
 #pics{gap:7px}#pics .pic{grid-template-columns:50px minmax(0,1fr);justify-items:start;align-items:center;align-content:center;text-align:left;padding:8px 6px 9px 9px;border-radius:18px;gap:8px}#pics .pic svg{width:50px}#pics .pic b{font-size:17px}#pics .pic small{font-size:14px;margin-top:2px;min-height:0}
 .hrm{grid-template-columns:1fr 1fr;gap:8px}.hrm button{padding:14px 6px 16px;border-radius:22px;gap:8px}.hrm .vw i{width:46px;height:46px;font-size:24px}}
+
+/* 180 фраз и вопросы-ответы */
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1040px;margin:0 auto}.qa li{background:var(--bg2);border-radius:26px;padding:16px;display:grid;gap:10px}.qa .ms.q{background:#fff;width:100%}.qa .an{display:grid;grid-template-columns:1fr 1fr;gap:8px}.qa .an .ms{width:100%;padding:10px 12px}.qa .an .ms.no{background:var(--k)}.qa .an .ms.on{background:var(--ink)}
+#abl{max-width:1040px;margin:0 auto}
+@media(max-width:640px){.mk .ctl .tabs:first-child{width:100%;justify-content:space-between}.mk .ctl .tabs:first-child .tab{padding:8px 9px}.qa{grid-template-columns:minmax(0,1fr);gap:10px}.qa li{padding:10px;border-radius:22px;gap:8px}.qa .an{gap:6px}.qa .an .ms{padding:9px 10px;gap:8px}.qa .an .ms>.ic{display:none}}
+main>section{overflow-x:clip}
 </style>
 
 </head>
@@ -411,7 +417,7 @@ section{padding:84px 0}.sh{margin-bottom:36px}.one{max-width:1040px;margin-left:
 </div></section>
 
 <section class="alt" id="ten"><div class="wrap">
-<div class="sh"><h2>10 глаголов, 60 готовых фраз</h2><p>Нажми на глагол и крути.</p></div>
+<div class="sh"><h2>10 глаголов, 180 готовых фраз</h2><p>Нажми на глагол, потом выбери, кто и как.</p></div>
 <div class="card mk" id="mk"><svg viewBox="0 0 120 106" aria-hidden="true"></svg><div class="phw"><button class="sp" type="button" data-say="" aria-label="Послушать фразу"><svg class="ic" aria-hidden="true"><use href="#i-vol"/></svg></button><p class="ph" aria-live="polite"></p></div><div class="ctl"><div class="tabs" role="group" aria-label="Кто"></div><div class="tabs" role="group" aria-label="Да, нет или вопрос"></div></div></div>
 <div class="pics" id="pics"></div>
 </div></section>
@@ -461,24 +467,45 @@ play(b,$$('.tab',b),i=>{im.forEach((x,k)=>x.classList.toggle('on',k===i));$('.cp
 <div class="pics p3" id="nr"></div>
 </div></section>
 
-<section class="alt" id="harm"><div class="wrap">
+<section class="alt" id="was"><div class="wrap">
+<div class="sh"><h2>Глагол приходит последним и приносит всё с собой</h2><p>Кто, когда, да или нет. По-русски это три слова. По-турецки один глагол, и он стоит <b>в конце фразы.</b></p></div>
+<div class="card gr mrg" id="mrg"><div class="tabs" role="group" aria-label="Фраза"></div><div class="mr" lang="ru"></div><svg class="mar" viewBox="0 0 60 44" aria-hidden="true"><path d="M30 2v34M14 22l16 16 16-16" fill="none" stroke="#0D0F17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="mt2" lang="tr"></div><div class="ex" style="justify-content:center"></div></div>
+<div class="leg3"><span class="pill f">когда: сейчас</span><span class="pill p">кто</span><span class="pill k">нет</span><span class="pill n">вопрос</span><span class="pill m">хвост соседа</span></div>
+<div class="grid g3 darks"><div class="card"><span class="rd"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg></span><h3>Отвечаешь одним словом</h3><p>Спросили глаголом, возвращаешь глагол. Evet можно даже не искать.</p></div><div class="card"><span class="rd"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg></span><h3>Ben отдыхает</h3><p>Слово я уже сидит в хвосте. Ben достают, когда спорят, чья очередь.</p></div><div class="card"><span class="rd"><svg class="ic" aria-hidden="true"><use href="#i-puzzle"/></svg></span><h3>Меняется только первое слово</h3><p>Çay istiyorum. Taksi istiyorum. Вторая половина фразы у тебя уже готова.</p></div></div>
+</div></section>
+
+<section id="harm"><div class="wrap">
 <div class="sh"><h2>Почему -⁠ıyor, а потом вдруг -⁠üyor</h2><p>Хвост подстраивается под последнюю гласную корня.</p></div>
 <div class="hrm" id="hr"></div>
 </div></section>
 
-<section id="odd"><div class="wrap">
+<section class="alt" id="odd"><div class="wrap">
 <div class="sh"><h2>Двое живут не по правилам</h2></div>
 <div class="duo" id="od"></div>
+<div class="nx one"><div class="own" id="abl"><div class="card ctl" style="align-content:center"><div><h3>Поставь другой корень, и он тоже сможет</h3><div class="tabs" data-k="r"></div></div><div><h3>Форма</h3><div class="tabs" data-k="f"></div></div></div><div class="card gr out" style="min-height:320px"><p class="phr" lang="tr"></p><div class="ex"></div><p class="hint"></p></div></div>
+</div>
+</div></section>
+
+<section id="qa"><div class="wrap">
+<div class="sh"><h2>Тебя об этом спросят</h2><p>Отвечай тем же глаголом. Да слева, нет справа.</p></div>
+<ul class="qa" id="qal"></ul>
 </div></section>
 
 <section class="alt" id="oops"><div class="wrap">
 <div class="sh"><h2>Шесть ошибок. Я сделал все</h2></div>
 <ul class="ers" id="er"></ul>
 </div></section>
-<section id="more"><div class="wrap one">
-<details class="fold"><summary><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg><span>Шпаргалка: вся таблица</span><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="fb0"><table class="tb v10" id="tb"><thead><tr><th scope="col">Глагол</th><th scope="col">Я да</th><th scope="col">Я нет</th><th scope="col">Ты?</th></tr></thead><tbody></tbody></table></div></details>
-<details class="fold" id="tasks"><summary><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg><span>Проверь себя: 5 заданий</span><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="fb0"><div class="tk" id="tk"></div>
-<div class="dark score" id="score"><div style="flex:1 1 320px"><h2>Готово <span id="scD">0</span> из 5</h2><p style="margin-top:14px;font-size:20px" id="scT"></p><div class="bs" id="scL" style="margin-top:20px"></div></div><p class="num"><span id="scN">0</span>/5</p></div></div></details>
+
+<section id="sum"><div class="wrap">
+<div class="sh"><h2>Вся тема на одном экране</h2><p>Меняется <b>корень.</b> Остальное стоит в тех же местах, поэтому таблицу читают сверху вниз, как список покупок.</p></div>
+<table class="tb v10" id="tb"><thead><tr><th scope="col">Глагол</th><th scope="col">Я да</th><th scope="col">Я нет</th><th scope="col">Ты?</th></tr></thead><tbody></tbody></table>
+<div class="note"><span class="rd"><svg class="ic" aria-hidden="true"><use href="#i-bookmark"/></svg></span><p>Если из всего гайда останется одна строчка, пусть будет эта: <b>корень, -⁠iyor, -⁠um, и всё это в конец фразы.</b></p></div>
+</div></section>
+
+<section id="tasks" style="background:var(--bg2)"><div class="wrap">
+<div class="sh"><h2>Десять заданий, все разные</h2><p>Ответ, и сразу видно почему. Соседка не торопит, лифт стоит.</p></div>
+<div class="tk" id="tk"></div>
+<div class="dark score" id="score"><div style="flex:1 1 320px"><h2>Готово <span id="scD">0</span> из 10</h2><p style="margin-top:14px;font-size:20px" id="scT">Реши все десять, и здесь появится разбор: какие ножки стоят крепко, а какие шатаются.</p><div class="bs" id="scL" style="margin-top:20px"></div></div><p class="num"><span id="scN">0</span>/10</p></div>
 <div class="dark by2 nx"><h2>Дальше весь турецкий по порядку</h2><a class="btn w" href="#platform"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg>Что внутри Alterna</a></div>
 </div></section>
 </main>
@@ -540,13 +567,19 @@ const V=[
 {k:'vermek',ru:'давать',y:'ver|iyor:f',n:'ver|m:k|iyor:f',o:'{Anahtar|ı:m}',r:['отдаю','отдаёшь','ключ'],c:'p',l:'Без <b>veriyorum</b> чужой ключ так и живёт у тебя.'},
 {k:'sormak',ru:'спрашивать',y:'sor|uyor:f',n:'sor|m:k|uyor:f',o:'{Fiyat|ı:m}',r:['спрашиваю','спрашиваешь','цену'],c:'n',l:'Без <b>soruyorum</b> остановку ищут до вечера.'},
 {k:'beklemek',ru:'ждать',y:'bekl|iyor:f',n:'bekle|m:k|iyor:f',o:'{Otobüs|ü:m}',r:['жду','ждёшь','автобус'],c:'k',l:'Без <b>bekliyorum</b> соседка уезжает на лифте одна.'}];
-/* форма: глагол, лицо 0 я / 1 ты, режим 0 да / 1 нет / 2 вопрос */
+/* форма: глагол, лицо 0 я 1 ты 2 он 3 мы 4 вы 5 они, режим 0 да / 1 нет / 2 вопрос */
+const PS=['um','sun','','uz','sunuz','lar'],PQ=['yum','sun','','yuz','sunuz',''];
+const tl=(s,x)=>x?`${s}|${x}:p`:s;
 const F=(v,p,m)=>{
- if(v.sp===1)return m===0?`{yapabil|ir:f|${p?'sin':'im'}:p}`:m===1?(p?'{yap|ama:k|z:f|sın:p}':'{yap|ama:k|m:p}'):(p?'{yapabil|ir:f} {|mi:n|sin:p}':'{yapabil|ir:f} {|mi:n|yim:p}');
+ if(v.sp===1){if(m===0)return `{yapabil|ir:f${['|im:p','|sin:p','','|iz:p','|siniz:p','|ler:p'][p]}}`;if(m===1)return `{yap|ama:k|${['m','zsın','z','yız','zsınız','zlar'][p]}:p}`;return p===5?'{yapabil|ir:f|ler:p} {|mi:n}':`{yapabil|ir:f} {|mi:n${['|yim:p','|sin:p','','|yiz:p','|siniz:p'][p]}}`}
  if(v.sp===2)return m===0?'{lazım|}':m===1?'{lazım|} {|değil:k}':'{lazım|} {|mı:n}';
- return m===0?`{${v.y}|${p?'sun':'um'}:p}`:m===1?`{${v.n}|${p?'sun':'um'}:p}`:`{${v.y}} {|mu:n|${p?'sun':'yum'}:p}`};
-const FR=(v,p,m)=>(v.sp===2?(p?'{San|a:m} ':'{Ban|a:m} '):'')+v.o+' '+F(v,p,m)+(m===2?'?':'.');
-const RU=(v,p,m)=>{if(v.sp===2)return `${v.r[p]} ${m===1?'не ':''}нужна ${v.r[2]}${m===2?'?':'.'}`;return `${p?'Ты':'Я'} ${m===1?'не ':''}${v.r[p]} ${v.r[2]}${m===2?'?':'.'}`};
+ if(m===2)return p===5?`{${v.y}|lar:p} {|mı:n}`:`{${v.y}} {|mu:n${PQ[p]?`|${PQ[p]}:p`:''}}`;
+ return `{${tl(m?v.n:v.y,PS[p])}}`};
+const DAT=['{Ban|a:m}','{San|a:m}','{On|a:m}','{Biz|e:m}','{Siz|e:m}','{Onlar|a:m}'];
+const FR=(v,p,m)=>(v.sp===2?DAT[p]+' ':'')+v.o+' '+F(v,p,m)+(m===2?'?':'.');
+const WHO=['Я','Ты','Он','Мы','Вы','Они'],DR=['Мне','Тебе','Ему','Нам','Вам','Им'];
+const RF={istemek:'хочу хочешь хочет хотим хотите хотят',bilmek:'знаю знаешь знает знаем знаете знают',anlamak:'понимаю понимаешь понимает понимаем понимаете понимают',görmek:'вижу видишь видит видим видите видят',yapabilmek:'могу можешь может можем можете могут',almak:'беру берёшь берёт берём берёте берут',vermek:'отдаю отдаёшь отдаёт отдаём отдаёте отдают',sormak:'спрашиваю спрашиваешь спрашивает спрашиваем спрашиваете спрашивают',beklemek:'жду ждёшь ждёт ждём ждёте ждут'};
+const RU=(v,p,m)=>{if(v.sp===2)return `${DR[p]} ${m===1?'не ':''}нужна ${v.r[2]}${m===2?'?':'.'}`;return `${WHO[p]} ${m===1?'не ':''}${RF[v.k].split(' ')[p]} ${v.r[2]}${m===2?'?':'.'}`};
 
 /* первый экран: стол на десяти ножках */
 const DESK=[];
@@ -596,7 +629,7 @@ const mk=$('#mk'),st={v:0,p:0,m:0},[c1,c2]=$$('.ctl .tabs',mk);
 o.innerHTML=V.map((v,i)=>`<button class="pic ${v.c}" type="button" aria-pressed="${!i}"><svg viewBox="0 0 120 106" aria-hidden="true">${A[i]}</svg><span><b lang="tr">${S(F(v,0,0))}</b><small>${YA[i]}</small></span></button>`).join('');const pc=$$('.pic',o);
 const dr=f=>{const v=V[st.v],t=cap(FR(v,st.p,st.m));$('svg',mk).innerHTML=A[st.v];$('.ph',mk).innerHTML=`<span lang="tr">${P(t)}</span><small>${nb(RU(v,st.p,st.m))}</small>`;$('.sp',mk).dataset.say=S(t);pc.forEach((x,i)=>{x.classList.toggle('sel',i===st.v);x.setAttribute('aria-pressed',i===st.v)});if(f&&G){$$('.ph .e',mk).forEach(pop);if(f===2)roll($('svg',mk))}};
 pc.forEach((x,i)=>x.onclick=()=>{st.v=i;dr(2);say($('.sp',mk).dataset.say,$('.sp',mk))});
-group(c1,['Я','Ты'],i=>{st.p=i;dr(1)});group(c2,['Да','Нет','Вопрос'],i=>{st.m=i;dr(1)});dr();
+group(c1,WHO,i=>{st.p=i;dr(1)});group(c2,['Да','Нет','Вопрос'],i=>{st.m=i;dr(1)});dr();
 if(G)seen(o,()=>G.from($$('.pic svg',o),{y:40,rotation:()=>G.utils.random(-20,20),duration:.7,stagger:.07,ease:'back.out(1.8)',...clear}),{t:.1})}
 
 /* пинг-понг */
@@ -609,6 +642,22 @@ const ask=()=>{const d=D[n];side(true);q.textContent=d[0];roll(q);pt.textContent
   clearTimeout(tm);sum+=(performance.now()-t0)/1000;x.classList.add('good');$$('.tab',pa).forEach(z=>z.disabled=true);side(false);setTimeout(()=>{++n<5?ask():end()},RM?350:750)})};
 const end=()=>{const a=sum/5;TM.b=a;sc.textContent=sf(a);q.textContent='Oyun bitti';pt.textContent=nb(`В среднем ${sf(a)} с на ответ.${TM.a?` У лифта было ${sf(TM.a)} с.`:''}`);pa.innerHTML='';go.hidden=false;go.innerHTML=ic('rotate')+'Ещё партию';TM.on&&TM.on()};
 go.onclick=()=>{n=0;sum=0;go.hidden=true;ask()}}
+
+/* три русских слова в одном турецком */
+{const b=$('#mrg'),D=[['Я понимаю',[['Я','p'],['понимаю','f']],'{Anl|ıyor:f|um:p}.'],['Я не понимаю',[['Я','p'],['не','k'],['понимаю','f']],'{Anla|m:k|ıyor:f|um:p}.'],['Ты понимаешь?',[['Ты','p'],['понимаешь','f'],['?','n']],'{Anl|ıyor:f} {|mu:n|sun:p}?'],['Ты не знаешь',[['Ты','p'],['не','k'],['знаешь','f']],'{Bil|m:k|iyor:f|sun:p}.']];
+const set=(i,f)=>{const d=D[i];$('.mr',b).innerHTML=d[1].map(x=>`<span class="tile ${x[1]}">${x[0]}</span>`).join('');$('.mt2',b).innerHTML=P(d[2].replace(/\.$/,''));$('.ex',b).innerHTML=sayB(S(d[2]))+`<p class="mut">${nb(['Корень anla, последняя a уступила место хвосту.','Одна m, и смысл развернулся.','Вопрос уносит лицо к себе: musun.','Корень bil, дальше всё то же самое.'][i])}</p>`;
+ if(f&&G){G.from($$('.tile',b),{y:-40,rotation:()=>G.utils.random(-10,10),duration:.45,stagger:.09,ease:'back.out(1.7)',...clear});G.from($$('.mt2 .w>*',b),{y:-110,rotation:()=>G.utils.random(-24,24),duration:.6,delay:.35,stagger:.1,ease:'back.out(1.5)',...clear})}};
+group($('.tabs',b),D.map(d=>d[0]),i=>set(i,1),1);set(1);seen(b,()=>set(1,1),{t:.5})}
+
+/* могу: другой корень */
+{const b=$('#abl'),D=[['gelmek','gel','прийти','e'],['almak','al','взять','a'],['görmek','gör','увидеть','e'],['sormak','sor','спросить','a'],['beklemek','bekle','подождать','ye']],st={r:0,f:0};
+const draw=f=>{const d=D[st.r],h=d[3].slice(-1),ab=d[3]+'bil',t=st.f===0?`{${d[1]}|${ab}|ir:f|im:p}.`:st.f===1?`{${d[1]}|${d[3]+'me'.replace('e',h)}:k|m:p}.`:`{${d[1]}|${ab}|ir:f} {|mi:n|yim:p}?`;$('.phr',b).innerHTML=P(cap(t));$('.ex',b).innerHTML=sayB(S(cap(t)))+`<p style="font-size:20px">${[`Я могу ${d[2]}.`,`Я не могу ${d[2]}.`,`Можно мне ${d[2]}?`][st.f]}</p>`;$('.hint',b).innerHTML=ic('search')+`<span>${nb(st.f===2?'Так просят что угодно: Bir çay alabilir miyim? Можно мне чай? Официанты это любят.':st.f===1?`Отказ без -bil: ${d[1]}-${d[3]}-m${h}-m.`:`Корень ${d[1]}, потом -${ab}, потом -ir и я.${d[3]==='ye'?' Две гласные рядом, поэтому между ними y.':''}`)}</span>`;if(f)$$('.phr .e',b).forEach(pop)};
+group($('[data-k=r]',b),D.map(d=>`<span lang="tr">${d[0]}</span>`),i=>{st.r=i;draw(1)});group($('[data-k=f]',b),['Могу','Не могу','Можно?'],i=>{st.f=i;draw(1)});draw()}
+
+/* тебя спросят */
+{const Q=[['Türkçe biliyor musun?','Знаешь турецкий?','Biraz biliyorum.','Немного знаю.','Bilmiyorum.','Не знаю.'],['Anlıyor musun?','Понимаешь?','Anlıyorum.','Понимаю.','Anlamıyorum.','Не понимаю.'],['Çay istiyor musun?','Хочешь чай?','İstiyorum.','Хочу.','İstemiyorum, sağ ol.','Не хочу, спасибо.'],['Poşet lazım mı?','Пакет нужен?','Lazım.','Нужен.','Lazım değil.','Не нужен.'],['Asansörü bekliyor musun?','Ждёшь лифт?','Bekliyorum.','Жду.','Beklemiyorum.','Не жду.'],['Adresi biliyor musunuz?','Вы знаете адрес?','Biliyorum.','Знаю.','Bilmiyorum.','Не знаю.'],['Bunu yapabilir misin?','Сможешь это сделать?','Yapabilirim.','Смогу.','Yapamam.','Не смогу.'],['Denizi görüyor musun?','Видишь море?','Görüyorum.','Вижу.','Görmüyorum.','Не вижу.']];
+const m=(t,ru,c)=>`<button class="ms ${c}" type="button" data-say="${t}" aria-label="Послушать: ${t}">${ic('vol')}<span><b lang="tr">${t}</b><small>${nb(ru)}</small></span></button>`;
+$('#qal').innerHTML=Q.map(q=>`<li>${m(q[0],q[1],'q')}<div class="an">${m(q[2],q[3],'r')}${m(q[4],q[5],'no')}</div></li>`).join('')}
 
 /* разговоры, соседи, исключения, ошибки */
 {const K='stroke="#0D0F17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"';
@@ -637,24 +686,31 @@ $('#er').innerHTML=[['Ben istiyorum çay.','Çay istiyorum.','Я хочу чай
 }
 
 /* появление блоков: только сдвиг, текст виден всегда */
-if(G){$$('.sh,.one,.scn,.rev,.ins li,.ers li,.duo .card,.hrm button').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)ScrollTrigger.create({trigger:el,start:'top 96%',once:true,onEnter:()=>G.from(el,{y:56,duration:.75,ease:'power3.out',...clear})})})}
+if(G){$$('.sh,.one,.scn,.rev,.ins li,.ers li,.duo .card,.hrm button,.qa li,.darks .card').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)ScrollTrigger.create({trigger:el,start:'top 96%',once:true,onEnter:()=>G.from(el,{y:56,duration:.75,ease:'power3.out',...clear})})})}
 tasks();
 if(window.adInit)adInit({$,$$,G,RM,play,nb,TM,sf});
 addEventListener('load',()=>{window.ScrollTrigger&&ScrollTrigger.refresh();onS()});document.fonts&&document.fonts.ready.then(()=>window.ScrollTrigger&&ScrollTrigger.refresh());
 
-function tasks(){const box=$('#tk'),res=Array(5).fill(null);const N=['Остановка','Собери пары','Собери фразу','Послушай','Касса в Migros'];
-const SEC=['#build','#ten','#build','#build','#ping'];
+function tasks(){const box=$('#tk'),res=Array(10).fill(null);const N=['Остановка','Собери пары','Впиши отказ','Собери фразу','Найди ошибку','Правда или нет','Четыре корзины','Послушай','Спроси в ответ','Касса в Migros'];
+const SEC=['#ten','#ten','#build','#near','#odd','#was','#harm','#build','#ten','#odd'];
 const T=N.map((n,i)=>{const d=document.createElement('article');d.className='task';d.innerHTML=`<div class="th"><span class="no">${i+1}</span><h3>${n}</h3></div><div class="bd"></div>`;box.append(d);return $('.bd',d)});
 const done=(i,ok,txt)=>{const t=T[i],p=t.closest('.task'),o=$('.fb',t);o&&o.remove();const f=document.createElement('div');f.className='fb '+(ok?'ok':'no');f.setAttribute('role','status');f.innerHTML=ic(ok?'okc':'noc')+`<p>${nb(txt)}</p>`;t.append(f);roll(f);if(res[i]===null){res[i]=ok;p.classList.add(ok?'ok':'bad');sum()}};
-const sum=()=>{const d=res.filter(x=>x!==null).length,n=res.filter(Boolean).length;$('#scD').textContent=d;$('#scN').textContent=n;if(d<5)return;const bad=res.map((x,i)=>x?null:i).filter(x=>x!==null);
- $('#scT').textContent=nb(n===5?'Пять из пяти. Стол стоит.':'Вот эти ножки шатаются:');$('#scL').innerHTML=bad.map(i=>`<a class="btn w" href="${SEC[i]}">${N[i]}</a>`).join('')+`<button class="btn o" type="button">${ic('rotate')}Решить заново</button>`;$('#scL button').onclick=()=>{box.innerHTML='';$('#scL').innerHTML='';$('#scD').textContent=$('#scN').textContent=0;$('#scT').textContent='';tasks();$('#tasks').scrollIntoView()}};
+const sum=()=>{const d=res.filter(x=>x!==null).length,n=res.filter(Boolean).length;$('#scD').textContent=d;$('#scN').textContent=n;if(d<10)return;const bad=res.map((x,i)=>x?null:i).filter(x=>x!==null);
+ $('#scT').textContent=nb(n===10?'Десять из десяти. Стол стоит. Можно садиться и разговаривать.':n>=7?'Стол стоит, пара ножек шатается. Подкрутить вот эти:':'Пока качается. Перечитай эти места и возвращайся:');$('#scL').innerHTML=bad.map(i=>`<a class="btn w" href="${SEC[i]}">${N[i]}</a>`).join('')+`<button class="btn o" type="button">${ic('rotate')}Решить заново</button>`;$('#scL button').onclick=()=>{box.innerHTML='';$('#scL').innerHTML='';$('#scD').textContent=$('#scN').textContent=0;$('#scT').textContent=nb('Второй круг. Обычно на нём уже смешно.');tasks();$('#tasks').scrollIntoView()}};
 const choice=(i,html,opts,ok,yes,no)=>{T[i].insertAdjacentHTML('beforeend',html+`<div class="tabs">${opts.map(o=>`<button class="tab" type="button" lang="tr">${o}</button>`).join('')}</div>`);const bs=$$('.tabs .tab',T[i]);bs.forEach((b,k)=>b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[ok].classList.add('good');if(k!==ok)b.classList.add('wrong');const g=$('.gap',T[i]);if(g){g.textContent=opts[ok];roll(g)}done(i,k===ok,k===ok?yes:no)})};
+const norm=s=>s.trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'').trim().toLocaleLowerCase('tr'),loose=s=>norm(s).replace(/[ıi̇]/g,'i').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/ö/g,'o').replace(/ü/g,'u').replace(/\u0307/g,'');
+const input=(i,html,ph,ans,show,yes,no)=>{T[i].innerHTML=html+`<form class="inp"><input type="text" lang="tr" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ph}" aria-label="Ответ"><button class="btn">Проверить</button></form><div class="keys" lang="tr" aria-label="Турецкие буквы">${[...'ıişğçöü'].map(c=>`<button type="button">${c}</button>`).join('')}</div>`;const x=$('input',T[i]);$$('.keys button',T[i]).forEach(k=>k.onclick=()=>{if(x.disabled)return;const a=x.selectionStart,b=x.selectionEnd;x.setRangeText(k.textContent,a,b,'end');x.focus()});
+ $('form',T[i]).onsubmit=e=>{e.preventDefault();if(!x.value.trim()){x.focus();return}const ok=ans.map(norm).includes(norm(x.value)),al=!ok&&ans.map(loose).includes(loose(x.value));x.disabled=true;$$('.keys button',T[i]).forEach(k=>k.disabled=true);const b=$('button',e.target);b.disabled=true;b.style.opacity=.4;const g=$('.gap',T[i]);if(g){g.textContent=show;roll(g)}done(i,ok||al,ok?yes:al?`Засчитано, только буквы подправь: <b lang="tr">${ans[0]}</b>. Точка над i в турецком меняет слово.`:no)}};
 /*1*/choice(0,`<p class="q" lang="tr">Otobüsü <span class="gap">…</span>.</p><p class="qr">Я жду автобус.</p>`,['bekliyor','bekliyorum','beklemiyorum','soruyorum'],1,'Bekle, потом -iyor, потом -um. Автобус идёт, ты стоишь, глагол в конце.','Нужно <b lang="tr">bekliyorum.</b> Без -um ждёт кто-то другой, с m внутри не ждёт никто.');
 /*2*/{const A=[['alıyorum','беру'],['veriyorum','даю'],['soruyorum','спрашиваю'],['görüyorum','вижу'],['anlıyorum','понимаю']],R=[3,0,4,2,1];T[1].innerHTML=`<p class="qr" style="margin-top:0">Нажми на глагол слева, потом на перевод справа.</p><div class="mt">${A.map((a,k)=>`<button class="tab" data-l="${k}" type="button" lang="tr">${a[0]}</button><button class="tab" data-r="${R[k]}" type="button">${A[R[k]][1]}</button>`).join('')}</div>`;let s=null,m=0,err=0;$$('.tab',T[1]).forEach(b=>b.onclick=()=>{if(b.dataset.l){$$('[data-l]',T[1]).forEach(x=>x.setAttribute('aria-pressed',x===b));s=b;return}if(!s)return;if(s.dataset.l===b.dataset.r){[s,b].forEach(x=>{x.classList.add('good');x.disabled=true;x.removeAttribute('aria-pressed');roll(x)});s=null;if(++m===5)done(1,!err,err?`Собрано, промахов: ${err}. Чаще всего путают alıyorum и anlıyorum: беру и понимаю. Разница в одной n.`:'Все пары сошлись. Даже alıyorum и anlıyorum, а между ними одна буква.')}else{err++;b.classList.add('wrong');setTimeout(()=>b.classList.remove('wrong'),600)}})}
-/*3*/{const w=['veriyorum','komşu','Anahtarı','veriyor','komşuya'],ok=['Anahtarı komşuya veriyorum','komşuya Anahtarı veriyorum'];T[2].innerHTML=`<p class="q">Я отдаю ключ соседке.</p><p class="qr">Два слова лишние. Нажимай по порядку, нажмёшь ещё раз, слово вернётся.</p><div class="drop" lang="tr"></div><div class="tabs" lang="tr" style="justify-content:flex-start"></div><button class="btn" type="button" style="margin-top:20px">Проверить</button>`;const dr=$('.drop',T[2]),src=$('.tabs',T[2]);w.forEach(x=>{const b=document.createElement('button');b.type='button';b.className='tab';b.textContent=x;b.onclick=()=>{(b.parentNode===src?dr:src).append(b);roll(b)};src.append(b)});$('.btn',T[2]).onclick=e=>{const v=$$('.tab',dr).map(x=>x.textContent).join(' ');if(!v)return;const r=ok.includes(v);$$('.tab',T[2]).forEach(x=>x.disabled=true);$$('.tab',dr).forEach(x=>x.classList.add(r?'good':'wrong'));e.currentTarget.style.display='none';done(2,r,r?'Что: anahtarı. Кому: komşuya. Глагол закрыл дверь.':'Правильно: <b lang="tr">Anahtarı komşuya veriyorum.</b> Что отдаю с хвостом -ı, кому отдаю с хвостом -ya, глагол последний.')}}
-/*4*/choice(3,`<div class="ex" style="margin-bottom:20px">${sayB('Bilmiyorum.','фразу')}<p class="ru mut">Нажми на динамик. Без звука тоже решается: человека спросили, где аптека, он развёл руками.</p></div>`,['Biliyorum.','Bilmiyorum.','Biliyor musun?'],1,'Bilmiyorum. Эту m и надо ловить ухом, она решает, найдёшь ли ты аптеку.','Там было <b lang="tr">bilmiyorum.</b> Послушай ещё раз: между bil и iyor коротко звучит m.');
-/*5*/{const g=[[['lazım','lazımım','istiyor'],0],[['istemiyor','istiyorum','istiyorsun'],1],[['anlıyorum','alıyorum','anlamıyorum'],2],[['bana','sana','beni'],0]];let k=0;const sel=()=>{const x=g[k++];return `<select aria-label="Пропуск ${k}"><option value="">?</option>${x[0].map((o,i)=>`<option value="${i}">${o}</option>`).join('')}</select>`};T[4].innerHTML=`<p class="let" lang="tr">Poşet ${sel()} mı?<br>Evet, bir poşet ${sel()}.<br>Kartınız var mı?<br>Pardon, ${sel()}. Bir dakika, ${sel()} çeviri lazım.</p><p class="qr" style="margin-top:14px">Пакет нужен? Да, я хочу один пакет. Карта у вас есть? Простите, не понимаю. Минуту, мне нужен перевод.</p><button class="btn" type="button">Проверить разговор</button>`;$('.btn',T[4]).onclick=e=>{const ss=$$('select',T[4]),e0=ss.find(s=>s.value==='');if(e0){e0.focus();return}let r=0;ss.forEach((s,i)=>{const o=+s.value===g[i][1];r+=o;s.disabled=true;s.classList.add(o?'good':'wrong');if(!o){s.value=g[i][1]}});e.currentTarget.style.display='none';done(4,r===4,(r===4?'Касса пройдена, очередь даже не вздохнула. ':`Верно ${r} из 4, в красных уже стоит правильное. `)+'Нужен ли пакет: lazım mı. Хочу: istiyorum. Не понимаю: anlamıyorum. Мне нужен: bana lazım.')}}
-
+/*3*/input(2,`<p class="q" lang="tr">Seni <span class="gap">…</span>.</p><p class="qr">Я тебя не понимаю. Глагол anlamak.</p>`,'anla…',['anlamıyorum'],'anlamıyorum','Anla, потом m, потом -ıyor и -um. Теперь тебе повторят. Медленнее, если повезёт.','Правильно <b lang="tr">anlamıyorum.</b> Корень anla, отрицание m, дальше -ıyor и -um.');
+/*4*/{const w=['veriyorum','komşu','Anahtarı','veriyor','komşuya'],ok=['Anahtarı komşuya veriyorum','komşuya Anahtarı veriyorum'];T[3].innerHTML=`<p class="q">Я отдаю ключ соседке.</p><p class="qr">Два слова лишние. Нажимай по порядку, нажмёшь ещё раз, слово вернётся.</p><div class="drop" lang="tr"></div><div class="tabs" lang="tr" style="justify-content:flex-start"></div><button class="btn" type="button" style="margin-top:20px">Проверить</button>`;const dr=$('.drop',T[3]),src=$('.tabs',T[3]);w.forEach(x=>{const b=document.createElement('button');b.type='button';b.className='tab';b.textContent=x;b.onclick=()=>{(b.parentNode===src?dr:src).append(b);roll(b)};src.append(b)});$('.btn',T[3]).onclick=e=>{const v=$$('.tab',dr).map(x=>x.textContent).join(' ');if(!v)return;const r=ok.includes(v);$$('.tab',T[3]).forEach(x=>x.disabled=true);$$('.tab',dr).forEach(x=>x.classList.add(r?'good':'wrong'));e.currentTarget.style.display='none';done(3,r,r?'Что: anahtarı. Кому: komşuya. Глагол закрыл дверь.':'Правильно: <b lang="tr">Anahtarı komşuya veriyorum.</b> Что отдаю с хвостом -ı, кому отдаю с хвостом -ya, глагол последний.')}}
+/*5*/{const w=['Bana','beş','dakika','lazımım.'];T[4].innerHTML=`<p class="qr" style="margin-top:0">Мне нужно пять минут. Одно слово сломано, нажми на него.</p><div class="tabs" lang="tr">${w.map(x=>`<button class="tab" type="button" style="font-size:22px">${x}</button>`).join('')}</div>`;const bs=$$('.tab',T[4]);bs.forEach((b,k)=>b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[3].classList.add('good');bs[3].textContent='lazım.';pop(bs[3]);if(k!==3)b.classList.add('wrong');done(4,k===3,k===3?'Lazım лицо не носит. Кому нужно, уже сказала bana.':'Сломано <b lang="tr">lazımım.</b> У lazım хвоста лица нет, про меня уже сказала bana.')})}
+/*6*/{const Q=[['Глагол в обычной турецкой фразе стоит в конце.',1],['Без ben фраза непонятна.',0],['Частица mu пишется отдельно от глагола.',1],['На вопрос глаголом отвечают только словом evet.',0]];T[5].innerHTML=`<ul class="tf">${Q.map(q=>`<li><span>${nb(q[0])}</span><span class="tabs"><button class="tab" type="button" aria-label="Правда">${ic('check')}</button><button class="tab" type="button" aria-label="Неправда">${ic('x')}</button></span></li>`).join('')}</ul>`;let n=0,g=0;$$('li',T[5]).forEach((l,k)=>{const bs=$$('.tab',l);bs.forEach((b,j)=>b.onclick=()=>{const r=(j===0)===!!Q[k][1];bs.forEach(x=>x.disabled=true);b.classList.add(r?'good':'wrong');g+=r;if(++n===4)done(5,g===4,(g===4?'Четыре из четырёх. ':`Верно ${g} из 4. `)+'Ben живёт в хвосте -um, а вместо evet спокойно возвращают сам глагол.')})})}
+/*7*/{const I=[['almak',0,'m'],['bilmek',1,'f'],['sormak',2,'p'],['görmek',3,'n'],['anlamak',0,'m'],['vermek',1,'f']],B=['-ıyor','-iyor','-uyor','-üyor'];T[6].innerHTML=`<p class="qr" style="margin-top:0">Какой хвост возьмёт глагол? Нажми на глагол, потом на корзину.</p><div class="tabs" lang="tr">${I.map((x,k)=>`<button class="tab" type="button" data-k="${k}">${x[0]}</button>`).join('')}</div><div class="bk3 bk4" lang="tr">${B.map((x,k)=>`<button class="bkt" type="button" data-b="${k}">${x}</button>`).join('')}</div>`;let s=null,n=0,err=0;$$('[data-k]',T[6]).forEach(b=>b.onclick=()=>{s=b;$$('[data-k]',T[6]).forEach(x=>x.setAttribute('aria-pressed',x===b))});$$('.bkt',T[6]).forEach(k=>k.onclick=()=>{if(!s)return;const it=I[s.dataset.k];if(+k.dataset.b===it[1]){const p=document.createElement('span');p.className='pill '+it[2];p.textContent=it[0];k.append(p);pop(p);s.remove();s=null;if(++n===6)done(6,!err,err?`Разложено, промахов: ${err}. Смотри на последнюю гласную корня без -mak и -mek: a даёт ı, e и i дают i, o даёт u, ö даёт ü.`:'Последняя гласная корня решила всё сама. Учить по отдельности ничего не пришлось.')}else{err++;s.classList.add('wrong');const z=s;setTimeout(()=>z.classList.remove('wrong'),600)}})}
+/*8*/choice(7,`<div class="ex" style="margin-bottom:20px">${sayB('Bilmiyorum.','фразу')}<p class="ru mut">Нажми на динамик. Без звука тоже решается: человека спросили, где аптека, он развёл руками.</p></div>`,['Biliyorum.','Bilmiyorum.','Biliyor musun?'],1,'Bilmiyorum. Эту m и надо ловить ухом, она решает, найдёшь ли ты аптеку.','Там было <b lang="tr">bilmiyorum.</b> Послушай ещё раз: между bil и iyor коротко звучит m.');
+/*9*/input(8,`<p class="q">Ты меня ждёшь?</p><p class="qr">Переведи целиком. Меня: beni, глагол beklemek.</p>`,'Beni …',['beni bekliyor musun','bekliyor musun'],'','Beni спереди, лицо ушло к mu. Теперь остаётся услышать bekliyorum.','Правильно: <b lang="tr">Beni bekliyor musun?</b> Глагол без лица, потом mu и -sun отдельным словом.');
+/*10*/{const g=[[['lazım','lazımım','istiyor'],0],[['istemiyor','istiyorum','istiyorsun'],1],[['anlıyorum','alıyorum','anlamıyorum'],2],[['bana','sana','beni'],0]];let k=0;const sel=()=>{const x=g[k++];return `<select aria-label="Пропуск ${k}"><option value="">?</option>${x[0].map((o,i)=>`<option value="${i}">${o}</option>`).join('')}</select>`};T[9].innerHTML=`<p class="let" lang="tr">Poşet ${sel()} mı?<br>Evet, bir poşet ${sel()}.<br>Kartınız var mı?<br>Pardon, ${sel()}. Bir dakika, ${sel()} çeviri lazım.</p><p class="qr" style="margin-top:14px">Пакет нужен? Да, я хочу один пакет. Карта у вас есть? Простите, не понимаю. Минуту, мне нужен перевод.</p><button class="btn" type="button">Проверить разговор</button>`;$('.btn',T[9]).onclick=e=>{const ss=$$('select',T[9]),e0=ss.find(s=>s.value==='');if(e0){e0.focus();return}let r=0;ss.forEach((s,i)=>{const o=+s.value===g[i][1];r+=o;s.disabled=true;s.classList.add(o?'good':'wrong');if(!o){s.value=g[i][1]}});e.currentTarget.style.display='none';done(9,r===4,(r===4?'Касса пройдена, очередь даже не вздохнула. ':`Верно ${r} из 4, в красных уже стоит правильное. `)+'Нужен ли пакет: lazım mı. Хочу: istiyorum. Не понимаю: anlamıyorum. Мне нужен: bana lazım.')}}
 }};
 document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init();
 })();
