@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="İstiyorum, biliyorum, anlıyorum и ещё семь. В картинках, с озвучкой и игрой на скорость.">
-<meta property="og:image" content="https://stellasdeutsch-dev.github.io/turkce-10-fiil/media/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/turkce-10-fiil/media/og.jpg?v=3d"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="10 турецких глаголов, на которых держится разговор">
 <meta property="og:description" content="İstiyorum, biliyorum, anlıyorum и ещё семь. В картинках, с озвучкой и игрой на скорость.">
 <meta name="theme-color" content="#FFFFFF">
@@ -24,6 +24,8 @@
 </style>
 <script defer src="assets/gsap-bundle.min.js"></script>
 
+<script>if(window.WebGL2RenderingContext){document.documentElement.classList.add("g3");setTimeout(function(){var d=document.documentElement;if(!d.classList.contains("g3on"))d.classList.add("g3late")},4000)}</script>
+<script async src="assets/scene3d.min.js?v=d371ee63" onerror="document.documentElement.classList.remove('g3')"></script>
 <style>
 :root{--ink:#0D0F17;--tx:#171717;--mut:#63646B;--bg:#fff;--bg2:#F7F7F7;--ln:#E6E6E6;
 --m:#DCF0FE;--mt:#0A5A94;--f:#FFE9CC;--ft:#9A4700;--n:#DDF5E4;--nt:#166B3B;--p:#ECE7FE;--pt:#5837B8;
@@ -313,6 +315,28 @@ section{padding:84px 0}.sh{margin-bottom:36px}.one{max-width:1040px;margin-left:
 #abl{max-width:1040px;margin:0 auto}
 @media(max-width:640px){.mk .ctl .tabs:first-child{width:100%;justify-content:space-between}.mk .ctl .tabs:first-child .tab{padding:8px 9px}.qa{grid-template-columns:minmax(0,1fr);gap:10px}.qa li{padding:10px;border-radius:22px;gap:8px}.qa .an{gap:6px}.qa .an .ms{padding:9px 10px;gap:8px}.qa .an .ms>.ic{display:none}}
 main>section{overflow-x:clip}
+
+/* 3D-сцены: канва лежит поверх старого рисунка, рисунок остаётся запасным */
+.v3{position:relative;display:block}.v3>svg{display:block;width:100%!important;height:auto}
+.c3d{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .35s;pointer-events:none}.ok3>.c3d{opacity:1}.c3d.grab{pointer-events:auto;touch-action:pan-y;cursor:grab}.c3d.grab:active{cursor:grabbing}
+.g3 .v3>svg,.g3 .desk .cup,.g3 .desk .brd,.g3 .lf .cab,.g3 .crt .ball,.g3 .crt .net,.g3 .crt .pl u{visibility:hidden}
+.g3late:not(.g3on) .v3>svg,.g3late:not(.g3on) .desk .cup,.g3late:not(.g3on) .desk .brd,.g3late:not(.g3on) .lf .cab,.g3late:not(.g3on) .crt .ball,.g3late:not(.g3on) .crt .net,.g3late:not(.g3on) .crt .pl u{visibility:visible}
+.g3 .cab *,.g3 .cab{visibility:hidden}.g3late:not(.g3on) .cab *{visibility:visible}
+.desk>.c3d{left:calc(50% - 50vw);top:-70px;width:100vw;max-width:none;height:calc(100% + 70px);z-index:0}.desk .legs{z-index:1}
+.g3on .legs .lg span{background:none!important;box-shadow:none!important;color:transparent}.g3on .desk.down .top{translate:0 var(--dr,200px)}.g3on .legs .off:after{border-color:transparent}
+.lf>.c3d{z-index:0}.lf .flr,.lf .sayq{z-index:2}
+.g3on .crt .pl{background:none;border:0;width:auto;height:auto;padding:0;bottom:16px}.g3on .crt .pl em{position:static;display:block;background:#fff;border-radius:99px;padding:7px 16px 9px}.g3on .crt .pl{z-index:2}
+.g3on .crt{background:#CDEFD8}
+.pic .v3{width:min(172px,96%);aspect-ratio:1/.92}.g3 .pic .v3>svg{width:60%!important;margin:auto}.p3 .pic .v3{width:min(230px,92%)}
+.mk>.v3{grid-row:span 2;width:100%;aspect-ratio:1/.95}.teav{width:min(520px,100%);aspect-ratio:1.42}.teav .tea{height:100%!important;width:auto!important;margin:0 auto}.stgv{width:100%;aspect-ratio:1.72}.dzv{width:min(340px,100%);aspect-ratio:1.45}
+.pic.on .v3{transform:translateY(-8px) scale(1.06)}.pic .v3{transition:transform .5s var(--ease)}
+@media(hover:hover){.pic:hover .v3{transform:translateY(-6px) scale(1.07)}}
+@media(max-width:640px){.g3 .mk>.v3,.mk>.v3{height:150px;aspect-ratio:auto;grid-row:auto}#pics .pic{grid-template-columns:66px minmax(0,1fr);padding:4px 6px 4px 5px;gap:6px}#pics .pic .v3{width:66px}#pics .pic b{font-size:16.5px}.p3 .pic .v3{width:104px}.p3 .pic{grid-template-columns:104px minmax(0,1fr);padding:6px 14px 6px 8px}.teav{aspect-ratio:1.4}.stgv{aspect-ratio:1.8}.dzv{width:100%;aspect-ratio:1.6}.g3on .crt .pl em{font-size:15px;padding:5px 13px 7px}.g3on .crt .pl{bottom:10px}}
+@media(prefers-reduced-motion:reduce){.c3d{transition:none}}
+.pic .w b{display:inline;font:inherit;letter-spacing:inherit}
+.mk>.v3{border-radius:24px;transition:background .35s}.mk>.v3[data-c=f]{background:var(--f)}.mk>.v3[data-c=m]{background:var(--m)}.mk>.v3[data-c=p]{background:var(--p)}.mk>.v3[data-c=n]{background:var(--n)}.mk>.v3[data-c=k]{background:var(--k)}
+@media(min-width:641px){.mk{grid-template-columns:240px minmax(0,1fr)}.g3on .desk .bub{left:calc(9% + 88px)}.g3on .desk .bub.r{left:auto;right:calc(9% + 88px)}}
+@media(max-width:640px){.g3on .lf .flr{left:62.5%}}
 </style>
 
 </head>
@@ -390,7 +414,7 @@ main>section{overflow-x:clip}
 
 <header class="hd"><div class="wrap">
 <a class="logo" href="#top" aria-label="В начало"><svg class="lg" viewBox="0 0 34 30" aria-hidden="true"><rect x="1" y="3" width="32" height="7" rx="3.5" fill="#0D0F17"/><g class="lgl"><rect x="4" y="12" width="5" height="16" rx="2.5" fill="#E8A33D"/><rect x="14.5" y="12" width="5" height="16" rx="2.5" fill="#4E9BD8"/><rect x="25" y="12" width="5" height="16" rx="2.5" fill="#8B6BE0"/></g></svg>on fiil</a>
-<nav class="nav" aria-label="Разделы"><a href="#story"><svg class="ic" aria-hidden="true"><use href="#i-time"/></svg>Лифт</a><a href="#build"><svg class="ic" aria-hidden="true"><use href="#i-puzzle"/></svg>Сборка</a><a href="#ten"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>60 фраз</a><a href="#talk"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>Разговоры</a><a href="#ping"><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg>Игра</a><a href="#oops"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>Ошибки</a></nav>
+<nav class="nav" aria-label="Разделы"><a href="#story"><svg class="ic" aria-hidden="true"><use href="#i-time"/></svg>Лифт</a><a href="#build"><svg class="ic" aria-hidden="true"><use href="#i-puzzle"/></svg>Сборка</a><a href="#ten"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>180 фраз</a><a href="#talk"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>Разговоры</a><a href="#ping"><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg>Игра</a><a href="#oops"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>Ошибки</a></nav>
 <a class="btn hb" href="#platform">Alterna</a></div>
 <div class="pb"></div></header>
 <main id="top">
@@ -410,7 +434,7 @@ main>section{overflow-x:clip}
 <section id="build"><div class="wrap">
 <div class="sh"><h2>Целая фраза внутри одного глагола</h2></div>
 <div class="card gr scn" id="bd">
-<svg class="tea" data-s="0" viewBox="0 0 220 190" aria-hidden="true"><defs><clipPath id="gl"><path d="M72 34q8 26 4 44-6 24-2 46 4 26 36 26t36-26q4-22-2-46-4-18 4-44z"/></clipPath></defs><ellipse cx="110" cy="160" rx="70" ry="13" fill="#fff" stroke="#0D0F17" stroke-width="4"/><g clip-path="url(#gl)"><rect x="60" y="20" width="100" height="140" fill="#fff"/><rect class="liq" x="60" y="52" width="100" height="110" fill="#C4502B"/></g><path d="M72 34q8 26 4 44-6 24-2 46 4 26 36 26t36-26q4-22-2-46-4-18 4-44z" fill="none" stroke="#0D0F17" stroke-width="4" stroke-linejoin="round"/><g class="stm" fill="none" stroke="#0D0F17" stroke-width="4" stroke-linecap="round"><path d="M96 22q6-8 0-16M122 22q6-8 0-16"/></g><g class="spn"><rect x="48" y="26" width="104" height="7" rx="3.5" fill="#0D0F17"/><ellipse cx="160" cy="29.5" rx="17" ry="10" fill="#0D0F17"/></g><g class="who"><circle cx="30" cy="92" r="18" fill="#FFE9CC" stroke="#0D0F17" stroke-width="4"/><path d="M4 150v-8a26 26 0 0 1 52 0v8z" fill="#DDF5E4" stroke="#0D0F17" stroke-width="4"/></g><g class="me"><circle cx="190" cy="92" r="18" fill="#FFE9CC" stroke="#0D0F17" stroke-width="4"/><path d="M164 150v-8a26 26 0 0 1 52 0v8z" fill="#ECE7FE" stroke="#0D0F17" stroke-width="4"/></g><g class="qm"><circle cx="110" cy="92" r="24" fill="#DDF5E4" stroke="#0D0F17" stroke-width="4"/><path d="M102 86a8 8 0 1 1 11 8q-3 2-3 6" fill="none" stroke="#0D0F17" stroke-width="4.5" stroke-linecap="round"/><circle cx="110" cy="107" r="3" fill="#0D0F17"/></g></svg>
+<span class="v3 teav" data-v="tea"><svg class="tea" data-s="0" viewBox="0 0 220 190" aria-hidden="true"><defs><clipPath id="gl"><path d="M72 34q8 26 4 44-6 24-2 46 4 26 36 26t36-26q4-22-2-46-4-18 4-44z"/></clipPath></defs><ellipse cx="110" cy="160" rx="70" ry="13" fill="#fff" stroke="#0D0F17" stroke-width="4"/><g clip-path="url(#gl)"><rect x="60" y="20" width="100" height="140" fill="#fff"/><rect class="liq" x="60" y="52" width="100" height="110" fill="#C4502B"/></g><path d="M72 34q8 26 4 44-6 24-2 46 4 26 36 26t36-26q4-22-2-46-4-18 4-44z" fill="none" stroke="#0D0F17" stroke-width="4" stroke-linejoin="round"/><g class="stm" fill="none" stroke="#0D0F17" stroke-width="4" stroke-linecap="round"><path d="M96 22q6-8 0-16M122 22q6-8 0-16"/></g><g class="spn"><rect x="48" y="26" width="104" height="7" rx="3.5" fill="#0D0F17"/><ellipse cx="160" cy="29.5" rx="17" ry="10" fill="#0D0F17"/></g><g class="who"><circle cx="30" cy="92" r="18" fill="#FFE9CC" stroke="#0D0F17" stroke-width="4"/><path d="M4 150v-8a26 26 0 0 1 52 0v8z" fill="#DDF5E4" stroke="#0D0F17" stroke-width="4"/></g><g class="me"><circle cx="190" cy="92" r="18" fill="#FFE9CC" stroke="#0D0F17" stroke-width="4"/><path d="M164 150v-8a26 26 0 0 1 52 0v8z" fill="#ECE7FE" stroke="#0D0F17" stroke-width="4"/></g><g class="qm"><circle cx="110" cy="92" r="24" fill="#DDF5E4" stroke="#0D0F17" stroke-width="4"/><path d="M102 86a8 8 0 1 1 11 8q-3 2-3 6" fill="none" stroke="#0D0F17" stroke-width="4.5" stroke-linecap="round"/><circle cx="110" cy="107" r="3" fill="#0D0F17"/></g></svg></span>
 <div class="blk" lang="tr"></div>
 <div class="cap"><button class="sp" type="button" data-say="" aria-label="Послушать фразу"><svg class="ic" aria-hidden="true"><use href="#i-vol"/></svg></button><p></p></div>
 <div class="tabs" role="group" aria-label="Что добавить"></div></div>
@@ -418,13 +442,13 @@ main>section{overflow-x:clip}
 
 <section class="alt" id="ten"><div class="wrap">
 <div class="sh"><h2>10 глаголов, 180 готовых фраз</h2><p>Нажми на глагол, потом выбери, кто и как.</p></div>
-<div class="card mk" id="mk"><svg viewBox="0 0 120 106" aria-hidden="true"></svg><div class="phw"><button class="sp" type="button" data-say="" aria-label="Послушать фразу"><svg class="ic" aria-hidden="true"><use href="#i-vol"/></svg></button><p class="ph" aria-live="polite"></p></div><div class="ctl"><div class="tabs" role="group" aria-label="Кто"></div><div class="tabs" role="group" aria-label="Да, нет или вопрос"></div></div></div>
+<div class="card mk" id="mk"><span class="v3"><svg viewBox="0 0 120 106" aria-hidden="true"></svg></span><div class="phw"><button class="sp" type="button" data-say="" aria-label="Послушать фразу"><svg class="ic" aria-hidden="true"><use href="#i-vol"/></svg></button><p class="ph" aria-live="polite"></p></div><div class="ctl"><div class="tabs" role="group" aria-label="Кто"></div><div class="tabs" role="group" aria-label="Да, нет или вопрос"></div></div></div>
 <div class="pics" id="pics"></div>
 </div></section>
 
 <section id="talk"><div class="wrap">
 <div class="sh"><h2>Скажи это уже сегодня</h2></div>
-<div class="card gr one dlg" id="dl"><div class="tabs" role="group" aria-label="Где ты"></div><div class="dl2"><svg class="stg" viewBox="0 0 320 130" aria-hidden="true"></svg><div class="cht"></div></div></div>
+<div class="card gr one dlg" id="dl"><div class="tabs" role="group" aria-label="Где ты"></div><div class="dl2"><span class="v3 stgv"><svg class="stg" viewBox="0 0 320 130" aria-hidden="true"></svg></span><div class="cht"></div></div></div>
 </div></section>
 
 <section id="ping"><div class="wrap">
@@ -523,6 +547,9 @@ const cap=s=>s.replace(/^(\{?)(\S)/,(_,a,b)=>a+b.toLocaleUpperCase('tr'));
 const nb=t=>t.replace(/(^|[\s(>])([А-Яа-яЁё]{1,2}|для|без|как|что|это|не|на|по) /g,'$1$2\u00a0').replace(/(^|[\s(\u00a0>])-(?=[a-zçğıöşü])/g,'$1-\u2060');
 const sayB=(t,l)=>`<button class="sp" type="button" data-say="${t}" aria-label="Послушать: ${l||t}">${ic('vol')}</button>`;
 const ex=(t,ru)=>`<div class="ex">${sayB(S(t))}<div><p class="de" lang="tr">${P(t)}</p><p class="ru">${nb(ru)}</p></div></div>`;
+/* события для 3D-сцен */
+const g3=(k,v)=>{(window.G3S=window.G3S||{})[k]=v;window.G3&&G3(k,v)};
+const v3=(svg,c='')=>`<span class="v3 ${c}">${svg}</span>`;
 const init=()=>{
 const G=!RM&&window.gsap&&window.ScrollTrigger?gsap:null;
 if(G){G.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true})}
@@ -587,6 +614,7 @@ const desk=(box,hs,opt={})=>{box.innerHTML=`<div class="top"><svg class="cup c1"
  const L=$$('.lg',box),top=$('.top',box),h0=hs&&hs.innerHTML;
  const upd=(i)=>{const off=L.map((l,k)=>l.classList.contains('off')?k:-1).filter(k=>k>=0),n=off.length,av=n?off.reduce((a,b)=>a+b,0)/n:4.5;
   box.classList.toggle('down',n===10);top.style.rotate=n&&n<10?`${(av-4.5)/4.5*Math.min(n,5)*(innerWidth<641?1.5:1.1)}deg`:'0deg';
+  g3('desk',{off:L.map(l=>l.classList.contains('off')),rot:n&&n<10?(av-4.5)/4.5*Math.min(n,5)*(innerWidth<641?1.5:1.1):0,down:n===10});
   if(hs){hs.innerHTML=nb(n===10?'<b>Стол на полу. Чай тоже.</b> Разговор окончен. Нажимай на места, ножки вернутся.':!n?h0:i!=null&&L[i].classList.contains('off')?V[i].l:`<b>Ножка на месте.</b> Без опоры пока: ${n}.`);roll(hs)}};
  L.forEach((l,i)=>l.onclick=()=>{const o=l.classList.toggle('off');l.setAttribute('aria-pressed',o);upd(i)});
  return{L,upd}};
@@ -595,11 +623,11 @@ const desk=(box,hs,opt={})=>{box.innerHTML=`<div class="top"><svg class="cup c1"
 /* лифт */
 const TM={};
 {const b=$('#lift'),cab=$('.cab',b),q=$('.sayq',b),sc=$('.sec',b),la=$('.la',b),lt=$('.lt',b),fl=$('.flr b',b);let t0,raf,gone;
-const tick=()=>{const s=(performance.now()-t0)/1000;sc.textContent=sf(s);const k=Math.min(1,s/6);$('.dr.l',b).style.transform=`translateX(${-100+100*k}%)`;$('.dr.r',b).style.transform=`translateX(${100-100*k}%)`;if(k===1&&!gone){gone=1;cab.classList.add('up');lt.textContent=nb('Уехала. Отвечай вдогонку!')}if(gone)fl.textContent=Math.min(9,1+Math.floor((s-6)/1.2)+1);raf=setTimeout(tick,60)};
-const start=()=>{gone=0;cab.classList.remove('up');fl.textContent=1;q.hidden=false;lt.textContent=nb('Ждёшь лифт?');const O=shuf([['Bekliyorum.',1],['Beklemek.',0,'Это просто слово ждать. А кто ждёт?'],['Ben asansör.',0,'Это значит: я лифт.']]);
+const tick=()=>{const s=(performance.now()-t0)/1000;sc.textContent=sf(s);const k=Math.min(1,s/6);g3('lift',{k,gone:k===1});$('.dr.l',b).style.transform=`translateX(${-100+100*k}%)`;$('.dr.r',b).style.transform=`translateX(${100-100*k}%)`;if(k===1&&!gone){gone=1;cab.classList.add('up');lt.textContent=nb('Уехала. Отвечай вдогонку!')}if(gone)fl.textContent=Math.min(9,1+Math.floor((s-6)/1.2)+1);raf=setTimeout(tick,60)};
+const start=()=>{gone=0;g3('lift',{start:1});cab.classList.remove('up');fl.textContent=1;q.hidden=false;lt.textContent=nb('Ждёшь лифт?');const O=shuf([['Bekliyorum.',1],['Beklemek.',0,'Это просто слово ждать. А кто ждёт?'],['Ben asansör.',0,'Это значит: я лифт.']]);
  la.innerHTML=`<div class="tabs" style="justify-content:flex-start" lang="tr">${O.map(o=>`<button class="tab" type="button">${o[0]}</button>`).join('')}</div>`;
  t0=performance.now();clearTimeout(raf);tick();
- $$('.tab',la).forEach((x,i)=>x.onclick=()=>{if(!O[i][1]){x.classList.add('wrong');x.disabled=true;lt.textContent=nb(O[i][2]);return}clearTimeout(raf);const s=(performance.now()-t0)/1000;TM.a=s;sc.textContent=sf(s);x.classList.add('good');$$('.tab',la).forEach(z=>z.disabled=true);
+ $$('.tab',la).forEach((x,i)=>x.onclick=()=>{if(!O[i][1]){x.classList.add('wrong');x.disabled=true;lt.textContent=nb(O[i][2]);return}clearTimeout(raf);g3('lift',{ok:1});const s=(performance.now()-t0)/1000;TM.a=s;sc.textContent=sf(s);x.classList.add('good');$$('.tab',la).forEach(z=>z.disabled=true);
   if(!gone){$$('.dr',b).forEach((d,k)=>d.style.transform=`translateX(${k?100:-100}%)`)}
   lt.textContent=nb(gone?'Верно. Лифт, правда, уже высоко.':'Жду. Верно, двери открыты!');
   const r=document.createElement('button');r.className='btn o';r.type='button';r.style.marginTop='14px';r.innerHTML=ic('rotate')+'Ещё раз';r.onclick=start;la.append(r);TM.on&&TM.on()})};
@@ -608,7 +636,7 @@ $('.btn',b).onclick=start}
 /* сборка: глагол растёт по кусочку */
 {const b=$('#bd'),tea=$('.tea',b),bl=$('.blk',b),D=[['Корень',[['iste','хотеть','']],'İste!','Захоти!'],['Сейчас',[['ist','хотеть',''],['iyor','сейчас','f']],'Ayşe istiyor.','Айше хочет.'],['Я',[['ist','хотеть',''],['iyor','сейчас','f'],['um','я','p']],'Çay istiyorum.','Я хочу чай.'],['Не',[['iste','хотеть',''],['m','не','k'],['iyor','сейчас','f'],['um','я','p']],'Çay istemiyorum.','Я не хочу чай.'],['?',[['ist','хотеть',''],['iyor','сейчас','f'],['mu','?','n'],['sun','ты','p']],'Çay istiyor musun?','Хочешь чай?']];let was=[];
 $('.tabs',b).innerHTML=D.map(d=>`<button class="tab" type="button">${d[0]}</button>`).join('');
-play(b,$$('.tab',b),n=>{const d=D[n];tea.dataset.s=n;bl.innerHTML=d[1].map(x=>`<span class="${x[2]}"><b>${x[0]}</b>${x[1]}</span>`).join('');$('.cap p',b).innerHTML=`<span lang="tr">${d[2]}</span><small>${d[3]}</small>`;$('.sp',b).dataset.say=d[2];
+play(b,$$('.tab',b),n=>{const d=D[n];tea.dataset.s=n;g3('tea',n);bl.innerHTML=d[1].map(x=>`<span class="${x[2]}"><b>${x[0]}</b>${x[1]}</span>`).join('');$('.cap p',b).innerHTML=`<span lang="tr">${d[2]}</span><small>${d[3]}</small>`;$('.sp',b).dataset.say=d[2];
  const now=d[1].map(x=>x[0]);if(G)$$('span',bl).forEach((s,i)=>{if(!was.includes(now[i])&&!/^iste?$/.test(now[i]))G.from(s,{y:-120,rotation:G.utils.random(-25,25),duration:.6,ease:'back.out(1.7)',...clear})});was=now},2600)}
 
 /* десятка в картинках и конструктор фраз */
@@ -626,8 +654,8 @@ const A=[
 `<path d="M22 100V14h44v28H22" fill="#4E9BD8" ${K}/><path d="M32 34V24h24v10z" fill="#fff" ${K}/><circle cx="82" cy="66" r="28" fill="#fff" ${K}/><path class="hnd" d="M82 66V48" ${K}/><path d="M82 66l12 7M10 100h24" ${K}/>`];
 const YA=['хочу','знаю','понимаю','вижу','могу','нужно','беру','даю','спрашиваю','жду'],o=$('#pics');
 const mk=$('#mk'),st={v:0,p:0,m:0},[c1,c2]=$$('.ctl .tabs',mk);
-o.innerHTML=V.map((v,i)=>`<button class="pic ${v.c}" type="button" aria-pressed="${!i}"><svg viewBox="0 0 120 106" aria-hidden="true">${A[i]}</svg><span><b lang="tr">${S(F(v,0,0))}</b><small>${YA[i]}</small></span></button>`).join('');const pc=$$('.pic',o);
-const dr=f=>{const v=V[st.v],t=cap(FR(v,st.p,st.m));$('svg',mk).innerHTML=A[st.v];$('.ph',mk).innerHTML=`<span lang="tr">${P(t)}</span><small>${nb(RU(v,st.p,st.m))}</small>`;$('.sp',mk).dataset.say=S(t);pc.forEach((x,i)=>{x.classList.toggle('sel',i===st.v);x.setAttribute('aria-pressed',i===st.v)});if(f&&G){$$('.ph .e',mk).forEach(pop);if(f===2)roll($('svg',mk))}};
+o.innerHTML=V.map((v,i)=>`<button class="pic ${v.c}" type="button" aria-pressed="${!i}">${v3(`<svg viewBox="0 0 120 106" aria-hidden="true">${A[i]}</svg>`)}<span><b lang="tr">${S(F(v,0,0))}</b><small>${YA[i]}</small></span></button>`).join('');const pc=$$('.pic',o);
+const dr=f=>{g3('mk',{...st,f});$('.v3',mk).dataset.c=V[st.v].c;const v=V[st.v],t=cap(FR(v,st.p,st.m));$('svg',mk).innerHTML=A[st.v];$('.ph',mk).innerHTML=`<span lang="tr">${P(t)}</span><small>${nb(RU(v,st.p,st.m))}</small>`;$('.sp',mk).dataset.say=S(t);pc.forEach((x,i)=>{x.classList.toggle('sel',i===st.v);x.setAttribute('aria-pressed',i===st.v)});if(f&&G){$$('.ph .e',mk).forEach(pop);if(f===2)roll($('svg',mk))}};
 pc.forEach((x,i)=>x.onclick=()=>{st.v=i;dr(2);say($('.sp',mk).dataset.say,$('.sp',mk))});
 group(c1,WHO,i=>{st.p=i;dr(1)});group(c2,['Да','Нет','Вопрос'],i=>{st.m=i;dr(1)});dr();
 if(G)seen(o,()=>G.from($$('.pic svg',o),{y:40,rotation:()=>G.utils.random(-20,20),duration:.7,stagger:.07,ease:'back.out(1.8)',...clear}),{t:.1})}
@@ -635,7 +663,7 @@ if(G)seen(o,()=>G.from($$('.pic svg',o),{y:40,rotation:()=>G.utils.random(-20,20
 /* пинг-понг */
 {const b=$('#pg'),q=$('.pq',b),pt=$('.pt',b),pa=$('.pa',b),sc=$('.sec',b),ball=$('.ball',b),go=$('.btn',b);
 const D=[['Türkçe biliyor musun?','Знаешь турецкий?','Biliyorum.',['Biliyorsun.','İstiyorum.']],['Çay istiyor musun?','Хочешь чай?','İstiyorum.',['İstiyor.','Bekliyorum.']],['Beni anlıyor musun?','Ты меня понимаешь?','Anlıyorum.',['Alıyorum.','Anlamak.']],['Asansörü bekliyor musun?','Ждёшь лифт?','Bekliyorum.',['Bekliyorsun.','Biliyorum.']],['Poşet lazım mı?','Пакет нужен?','Lazım.',['Lazımım.','Veriyorum.']]];
-let n,sum,t0,tm;const side=r=>{ball.classList.toggle('r',r)};
+let n,sum,t0,tm;const side=r=>{ball.classList.toggle('r',r);g3('ping',r)};
 const tick=()=>{sc.textContent=sf((performance.now()-t0)/1000);tm=setTimeout(tick,80)};
 const ask=()=>{const d=D[n];side(true);q.textContent=d[0];roll(q);pt.textContent=`${n+1} из 5. ${d[1]}`;const O=shuf([d[2],...d[3]]);pa.innerHTML=O.map(o=>`<button class="tab" type="button" lang="tr">${o}</button>`).join('');t0=performance.now();clearTimeout(tm);tick();
  $$('.tab',pa).forEach((x,i)=>x.onclick=()=>{if(O[i]!==d[2]){x.classList.add('wrong');x.disabled=true;pt.textContent=nb({'Biliyorsun.':'Это ты знаешь. А спросили тебя.','İstiyor.':'Хвоста лица нет, значит, хочет кто-то третий.','Anlamak.':'Форма из словаря. Без лица мяч не долетает.','Alıyorum.':'Одна буква: это я беру.','Bekliyorsun.':'Это ты ждёшь. Нужно про себя.','Lazımım.':'Это значит, что нужен ты. В пакет.'}[O[i]]||'Глагол другой. Возвращай тот, который прилетел.');return}
@@ -668,15 +696,15 @@ const tea=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><ellipse c
 const PR={cafe:tea(160,66),taxi:`<g transform="translate(160 78)"><path d="M-14-38h28v12h-28z" fill="#fff" ${K}/><path d="M-30-2l10-24h40l10 24z" fill="#fff" ${K}/><path d="M-50 28V6q0-8 8-8h84q8 0 8 8v22z" fill="#FFD76A" ${K}/><circle cx="-28" cy="30" r="11" fill="#0D0F17"/><circle cx="28" cy="30" r="11" fill="#0D0F17"/><path d="M0-26v24" ${K}/></g>`,shop:`<g transform="translate(160 66)"><path d="M-30-14h60l6 56h-72z" fill="#E7718D" ${K}/><path d="M-14-2v-18a14 14 0 0 1 28 0v18" fill="none" ${K}/></g>`,pill:`<g transform="translate(160 66)"><rect x="-32" y="-38" width="64" height="78" rx="10" fill="#fff" ${K}/><path d="M-7-20H7v13h13V7H7v13H-7V7h-13V-7h13z" fill="#2E9E5B" ${K}/></g>`,ask:`<g transform="translate(160 60)"><path d="M-36-36h72a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12H4l-20 18V28h-20a12 12 0 0 1-12-12v-40a12 12 0 0 1 12-12z" fill="#fff" ${K}/><path d="M-9-12a9 9 0 1 1 13 9q-4 2-4 7M0 16v.5" fill="none" stroke="#0D0F17" stroke-width="5.5" stroke-linecap="round"/></g>`};
 const ms=(t,ru,c='')=>`<button class="ms ${c}" type="button" data-say="${t}" aria-label="Послушать: ${t}">${ic('vol')}<span><b lang="tr">${t}</b><small>${nb(ru)}</small></span></button>`;
 const D=[['Кафе','cafe','sh',GR,[['Ne istiyorsunuz?','Что вы хотите?'],['Çay istiyorum. Şeker istemiyorum.','Хочу чай. Сахар не хочу.'],['Hesabı alabilir miyim?','Можно счёт?']]],['Такси','taxi','hat',OR,[['Adresi biliyor musunuz?','Вы знаете адрес?'],['Evet, biliyorum.','Да, знаю.'],['Evi görüyorum, burada!','Вижу дом, здесь!']]],['Магазин','shop','bun',PK,[['Poşet istiyor musunuz?','Вам нужен пакет?'],['Hayır, istemiyorum.','Нет, не хочу.'],['Bunu alıyorum.','Беру вот это.']]],['Аптека','pill','lo',GR,[['Buyurun, ne lazım?','Слушаю, что нужно?'],['Bana ağrı kesici lazım.','Мне нужно обезболивающее.'],['Bir şey sorabilir miyim?','Можно кое-что спросить?']]],['Не понял','ask','hat',VI,[['Anlıyor musunuz?','Вы понимаете?'],['Anlamıyorum.','Не понимаю.'],['Tekrar edebilir misiniz?','Можете повторить?']]]];
-const b=$('#dl'),ch=$('.cht',b);const set=(i,f)=>{const d=D[i];$('.stg',b).innerHTML=man(52,66,d[2],d[3],1.1)+PR[d[1]]+man(268,66,'sh',BL,1.1);ch.innerHTML=d[4].map((m,k)=>ms(m[0],m[1],k?'r':'')).join('');if(f&&G){G.from($$('.ms',ch),{y:26,scale:.9,duration:.45,stagger:.16,ease:'back.out(1.6)',...clear});G.from($('.stg',b).children,{y:24,duration:.45,stagger:.08,ease:'back.out(1.8)'})}};
+const b=$('#dl'),ch=$('.cht',b);const set=(i,f)=>{g3('talk',i);const d=D[i];$('.stg',b).innerHTML=man(52,66,d[2],d[3],1.1)+PR[d[1]]+man(268,66,'sh',BL,1.1);ch.innerHTML=d[4].map((m,k)=>ms(m[0],m[1],k?'r':'')).join('');if(f&&G){G.from($$('.ms',ch),{y:26,scale:.9,duration:.45,stagger:.16,ease:'back.out(1.6)',...clear});G.from($('.stg',b).children,{y:24,duration:.45,stagger:.08,ease:'back.out(1.8)'})}};
 group($('.tabs',b),D.map(d=>d[0]),i=>set(i,1));set(0);seen(b,()=>set(0,1));
 /* сосед */
 const hd=(x,y)=>`<path d="M${x} ${y}h-26m10-10l-10 10 10 10" fill="none" ${K}/>`;
-$('#nr').innerHTML=[['m','Çay istiyorum','хочу чай, любой','Çay istiyorum.',tea(28,58,.62)+tea(62,50,.62)+tea(96,58,.62)],['p','{Çay|ı:k} istiyorum','хочу вот этот чай','Çayı istiyorum.',tea(46,54,.95)+hd(112,50)],['n','{San|a:k} soruyorum','спрашиваю у тебя','Sana soruyorum.',man(60,48,'bun',OR)]].map(x=>`<button class="pic ${x[0]}" type="button" data-say="${x[3]}" aria-label="Послушать: ${x[3]}"><svg viewBox="0 0 120 106" aria-hidden="true">${x[4]}</svg><span><b lang="tr">${P(x[1])}</b><small>${x[2]}</small></span></button>`).join('');
+$('#nr').innerHTML=[['m','Çay istiyorum','хочу чай, любой','Çay istiyorum.',tea(28,58,.62)+tea(62,50,.62)+tea(96,58,.62)],['p','{Çay|ı:k} istiyorum','хочу вот этот чай','Çayı istiyorum.',tea(46,54,.95)+hd(112,50)],['n','{San|a:k} soruyorum','спрашиваю у тебя','Sana soruyorum.',man(60,48,'bun',OR)]].map(x=>`<button class="pic ${x[0]}" type="button" data-say="${x[3]}" aria-label="Послушать: ${x[3]}">${v3(`<svg viewBox="0 0 120 106" aria-hidden="true">${x[4]}</svg>`)}<span><b lang="tr">${P(x[1])}</b><small>${x[2]}</small></span></button>`).join('');
 /* гармония */
 $('#hr').innerHTML=[['a','ı','alıyorum','беру'],['e','i','veriyorum','даю'],['o','u','soruyorum','спрашиваю'],['ö','ü','görüyorum','вижу']].map(x=>`<button type="button" data-say="${cap(x[2])}" aria-label="Послушать: ${x[2]}"><span class="vw" lang="tr"><i>${x[0]}</i><i>${x[1]}</i></span><b lang="tr">-${x[1]}yor</b><span lang="tr">${x[2]}<small lang="ru">${x[3]}</small></span></button>`).join('');
 /* двое со звёздочкой */
-$('#od').innerHTML=[['lazım','Нужно. Хвостов не берёт.',PR.pill,[['Bana su lazım.','Мне нужна вода.'],['Bana su lazım değil.','Мне не нужна вода.'],['Sana su lazım mı?','Тебе нужна вода?']]],['yapabilirim','Могу. Внутри сидит -abil.',PR.cafe,[['Bunu yapabilirim.','Я могу это сделать.'],['Bunu yapamam.','Я не могу это сделать.'],['Çay alabilir miyim?','Можно мне чай?']]]].map((x,i)=>`<div class="card gr"><h3 lang="tr">${x[0]}</h3><svg class="dz" viewBox="60 6 200 116" aria-hidden="true">${i?`<g transform="translate(40 0)">${x[2]}</g>${man(114,66,'bun',OR)}`:`<g transform="translate(40 0)">${x[2]}</g>${man(114,66,'lo',BL)}`}</svg><p>${nb(x[1])}</p><div class="msl">${x[3].map(m=>ms(m[0],m[1])).join('')}</div></div>`).join('');$$('#od .ms').forEach(x=>x.style.background='#fff');
+$('#od').innerHTML=[['lazım','Нужно. Хвостов не берёт.',PR.pill,[['Bana su lazım.','Мне нужна вода.'],['Bana su lazım değil.','Мне не нужна вода.'],['Sana su lazım mı?','Тебе нужна вода?']]],['yapabilirim','Могу. Внутри сидит -abil.',PR.cafe,[['Bunu yapabilirim.','Я могу это сделать.'],['Bunu yapamam.','Я не могу это сделать.'],['Çay alabilir miyim?','Можно мне чай?']]]].map((x,i)=>`<div class="card gr"><h3 lang="tr">${x[0]}</h3><span class="v3 dzv"><svg class="dz" viewBox="60 6 200 116" aria-hidden="true">${i?`<g transform="translate(40 0)">${x[2]}</g>${man(114,66,'bun',OR)}`:`<g transform="translate(40 0)">${x[2]}</g>${man(114,66,'lo',BL)}`}</svg></span><p>${nb(x[1])}</p><div class="msl">${x[3].map(m=>ms(m[0],m[1])).join('')}</div></div>`).join('');$$('#od .ms').forEach(x=>x.style.background='#fff');
 /* ошибки */
 $('#er').innerHTML=[['Ben istiyorum çay.','Çay istiyorum.','Я хочу чай.','Глагол в конце. Без ben и так понятно.'],['Çay istemeyorum.','Çay istemiyorum.','Я не хочу чай.','Перед -iyor буква e пропадает.'],['Sende soruyorum.','Sana soruyorum.','Я спрашиваю у тебя.','По-турецки спрашивают кому: тебе.'],['Ben lazım para.','Bana para lazım.','Мне нужны деньги.','Ben lazım значит “я нужен”. Денег от этого не прибавится.'],['Anlıyorsun mu?','Anlıyor musun?','Ты понимаешь?','Хвост -sun уходит к mu.'],['Yapabilmem.','Yapamam.','Я не могу.','Не могу, значит, и -bil не может.']].map(m=>`<li><p class="bad" lang="tr">${ic('x')}<span>${m[0]}</span></p>${ms(m[1],m[2])}<p class="wy">${nb(m[3])}</p></li>`).join('');
 }
